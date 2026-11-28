@@ -27,7 +27,7 @@
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
 
   <!-- Google Tag Manager: quando tiver o contêiner (GTM-XXXXXXX), cole o snippet aqui.
-       A página já envia ao dataLayer os eventos whatsapp_click, lead_submit, generate_lead e lead_webhook_error. -->
+       A página já envia ao dataLayer os eventos whatsapp_click, instagram_click, lead_submit, generate_lead e lead_webhook_error. -->
 
   <script type="application/ld+json">
   {
@@ -40,6 +40,7 @@
     "telephone": "+55-11-98844-7237",
     "email": "contato@azulemprestimosabc.com.br",
     "areaServed": { "@type": "Country", "name": "Brasil" },
+    "sameAs": ["https://www.instagram.com/azulemprestimosabc"],
     "address": { "@type": "PostalAddress", "addressRegion": "SP", "addressCountry": "BR" },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
@@ -213,9 +214,9 @@
     .bank.pan img{transform:scale(.94)}
     .bank.safra img{transform:scale(1.05)}
     .bank.santander img{transform:scale(.96)}
-    .bank.c6 img{transform:scale(.96)}
-    .bank.facta img{transform:scale(.88)}
-    .bank.crefisa img{transform:scale(.69)}
+    .bank.c6 img{transform:scale(2.33);filter:invert(1) brightness(1.164)} /* arquivo original tem fundo preto: o filtro deixa o logo escuro no fundo branco */
+    .bank.facta img{transform:scale(2.26)}
+    .bank.crefisa img{transform:scale(1.69)}
     .central{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:9px 15px;border-radius:999px;background:#EEF4FC;border:1px solid #D6E4F7;color:var(--tinta);font-weight:600;font-size:14px}
     .central .i{width:18px;height:18px;color:var(--azul)}
 
@@ -472,6 +473,7 @@
       <symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
       <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
       <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
       <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
       <symbol id="i-car-front" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
       <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
@@ -661,9 +663,9 @@
             <div class="bank pan"><img src="assets/bancos/pan.png" alt="Banco PAN" width="150" height="76" loading="lazy" decoding="async" /></div>
             <div class="bank mercantil"><img src="assets/bancos/mercantil.png" alt="Mercantil" width="150" height="76" loading="lazy" decoding="async" /></div>
             <div class="bank bb"><img src="assets/bancos/banco-do-brasil.png" alt="Banco do Brasil" width="150" height="76" loading="lazy" decoding="async" /></div>
-            <div class="bank c6"><img src="assets/bancos/c6.png" alt="C6 Bank" width="150" height="76" loading="lazy" decoding="async" /></div>
-            <div class="bank facta"><img src="assets/bancos/facta.png" alt="Facta" width="150" height="76" loading="lazy" decoding="async" /></div>
-            <div class="bank crefisa"><img src="assets/bancos/crefisa.png" alt="Crefisa" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank c6"><img src="assets/bancos/c6-bank.PNG" alt="C6 Bank" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank facta"><img src="assets/bancos/BANCOS-FACTA.png" alt="Facta" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank crefisa"><img src="assets/bancos/Crefisa.PNG" alt="Crefisa" width="150" height="76" loading="lazy" decoding="async" /></div>
           </div>
         </div>
         <p class="central"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-landmark"/></svg>Instituições reguladas pelo Banco Central do Brasil</p>
@@ -902,6 +904,7 @@
         <ul class="contact">
           <li><svg class="i i-fill" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><a data-wa="rodape" target="_blank" rel="noopener noreferrer" href="https://wa.me/5511988447237?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20simula%C3%A7%C3%A3o%20de%20cr%C3%A9dito.">(11) 98844-7237</a></li>
           <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><a href="mailto:contato@azulemprestimosabc.com.br">contato@azulemprestimosabc.com.br</a></li>
+          <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg><a href="https://www.instagram.com/azulemprestimosabc" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Azul Empréstimos ABC: @azulemprestimosabc">@azulemprestimosabc</a></li>
           <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span>Segunda a sexta: 8h às 18h<br />Sábado: 8h às 13h</span></li>
           <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><span>São Paulo, SP<br />Atendimento em todo o Brasil</span></li>
         </ul>
@@ -944,6 +947,7 @@
     document.addEventListener("click", (e) => {
       const link = e.target.closest('a[href^="https://wa.me/"]');
       if (link) registrar("whatsapp_click", { posicao: link.dataset.wa || "link" });
+      if (e.target.closest('a[href*="instagram.com"]')) registrar("instagram_click");
     });
 
     // Guarda UTMs e IDs de clique de anúncios durante a visita
@@ -1058,7 +1062,12 @@
     // ---------- Logos das instituições em faixa contínua ----------
     (function faixaDeLogos() {
       const faixa = $("#marquee"), trilho = $("#marqueeTrack");
-      if (!faixa || !trilho || reduzMovimento) return;
+      if (!faixa || !trilho) return;
+      // Se algum logo não carregar (por exemplo, arquivo que faltou subir no GitHub), o card some em vez de aparecer quebrado
+      const esconderSeQuebrar = (img) => { img.closest(".bank").style.display = "none"; };
+      trilho.addEventListener("error", (e) => { if (e.target.tagName === "IMG") esconderSeQuebrar(e.target); }, true);
+      trilho.querySelectorAll("img").forEach((img) => { if (img.complete && img.naturalWidth === 0) esconderSeQuebrar(img); });
+      if (reduzMovimento) return;
       // A velocidade fica a mesma não importa quantos bancos existam (cerca de 4,75 s por logo)
       trilho.style.animationDuration = (trilho.children.length * 4.75).toFixed(1) + "s";
       Array.from(trilho.children).forEach((item) => {
