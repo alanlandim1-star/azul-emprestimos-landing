@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Azul Empréstimos | Simulação de crédito FGTS, consignado e pessoal</title>
-  <meta name="description" content="Simule crédito com a Azul Empréstimos: antecipação do FGTS, consignado, crédito pessoal, refinanciamento de veículos e crédito PJ. Atendimento humano pelo WhatsApp." />
+  <meta name="description" content="Antecipação do FGTS, consignado, crédito pessoal, empréstimo com garantia e financiamento de veículo e imóvel. Atendimento pelo WhatsApp em todo o Brasil." />
   <link rel="canonical" href="https://azulemprestimosabc.com.br/" />
   <meta name="theme-color" content="#04162F" />
 
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Azul Empréstimos" />
   <meta property="og:title" content="Azul Empréstimos | Simulação de crédito" />
-  <meta property="og:description" content="FGTS, consignado, crédito pessoal e PJ com atendimento humano pelo WhatsApp. Não cobramos nada antecipado." />
+  <meta property="og:description" content="Crédito sob medida: FGTS, consignado, empréstimo com garantia e financiamento, com atendimento humano pelo WhatsApp. Não cobramos nada antecipado." />
   <meta property="og:url" content="https://azulemprestimosabc.com.br/" />
   <meta property="og:image" content="https://azulemprestimosabc.com.br/assets/favicon.PNG" />
 
@@ -39,6 +39,8 @@
     "image": "https://azulemprestimosabc.com.br/assets/favicon.PNG",
     "telephone": "+55-11-98844-7237",
     "email": "contato@azulemprestimosabc.com.br",
+    "areaServed": { "@type": "Country", "name": "Brasil" },
+    "address": { "@type": "PostalAddress", "addressRegion": "SP", "addressCountry": "BR" },
     "openingHoursSpecification": [
       { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
       { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
@@ -129,7 +131,7 @@
     .badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 10px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);color:#D7E8FF;font-size:14px;font-weight:600}
     .badge .i{width:17px;height:17px;color:var(--ceu)}
     h1{font-stretch:115%;font-weight:800;font-size:clamp(2.3rem,1.2rem + 3.1vw,3.75rem);line-height:1.03;letter-spacing:-.028em;margin:20px 0 22px;max-width:15ch;text-wrap:balance}
-    .h1-accent{color:var(--ceu)}
+    .h1-accent{display:block;color:var(--ceu)}
     .lead{font-size:clamp(1.05rem,.98rem + .3vw,1.2rem);line-height:1.6;color:rgba(226,238,255,.84);max-width:52ch}
     .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:30px}
     .hours{font-size:14px;line-height:1.45;color:rgba(214,230,255,.72)}
@@ -211,27 +213,36 @@
     .bank.pan img{transform:scale(.94)}
     .bank.safra img{transform:scale(1.05)}
     .bank.santander img{transform:scale(.96)}
+    .bank.c6 img{transform:scale(.96)}
+    .bank.facta img{transform:scale(.88)}
+    .bank.crefisa img{transform:scale(.69)}
     .central{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding:9px 15px;border-radius:999px;background:#EEF4FC;border:1px solid #D6E4F7;color:var(--tinta);font-weight:600;font-size:14px}
     .central .i{width:18px;height:18px;color:var(--azul)}
 
     /* Serviços */
     .servicos{background:var(--gelo);overflow:hidden}
-    .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+    .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+    .bento > .svc{grid-column:span 3}
+    .bento > .svc-third{grid-column:span 4}
     .svc{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:20px;background:#fff;border:1px solid var(--linha);transition:border-color .25s ease,box-shadow .25s ease}
     .svc:hover{border-color:#B9CDEA;box-shadow:0 20px 44px -26px rgba(4,22,47,.4)}
     .svc-icon{width:46px;height:46px;margin-bottom:6px;border-radius:13px;display:grid;place-items:center;background:#E8F1FD;color:var(--azul);transition:background-color .25s ease,color .25s ease}
     .svc-icon .i{width:22px;height:22px}
     .svc:hover .svc-icon{background:var(--azul);color:#fff}
-    .svc h3{font-size:1.125rem;font-weight:700;font-stretch:106%;line-height:1.25;color:var(--tinta)}
+    .svc-group{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin-top:26px;font-size:1rem;font-weight:700;font-stretch:106%;color:var(--texto)}
+    .svc-group::after{content:"";flex:1;height:1px;background:var(--linha)}
+    .bento > .svc-group:first-child{margin-top:0}
+    .svc h4{font-size:1.125rem;font-weight:700;font-stretch:106%;line-height:1.25;color:var(--tinta)}
     .svc p{font-size:15px;line-height:1.55;color:var(--texto)}
     .svc-cta{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:6px;width:max-content;max-width:100%;font-weight:700;font-size:15px;color:var(--azul-vivo)}
     .svc-cta .i{width:17px;height:17px;transition:transform .2s ease}
     .svc-cta:hover .i{transform:translateX(3px)}
-    .svc-feature{grid-column:span 2;min-height:260px;padding:32px}
-    .svc-feature h3{font-size:clamp(1.45rem,1.1rem + 1vw,1.8rem);font-stretch:114%;font-weight:800;letter-spacing:-.015em}
+    .bento > .svc-feature{grid-column:span 6}
+    .svc-feature{min-height:260px;padding:32px}
+    .svc-feature h4{font-size:clamp(1.45rem,1.1rem + 1vw,1.8rem);font-stretch:114%;font-weight:800;letter-spacing:-.015em}
     .svc-feature p{font-size:1.0625rem;max-width:40ch}
     .svc-blue{background:linear-gradient(140deg,#023B82 0%,#0B4FB0 100%);border-color:transparent}
-    .svc-blue h3{color:#fff}
+    .svc-blue h4{color:#fff}
     .svc-blue p{color:rgba(225,238,255,.86)}
     .svc-blue .svc-icon{background:rgba(255,255,255,.13);color:#fff}
     .svc-blue:hover .svc-icon{background:#fff;color:var(--azul)}
@@ -239,11 +250,13 @@
     .svc-blue:hover{border-color:transparent;box-shadow:0 24px 50px -24px rgba(2,59,130,.6)}
     .svc-mark{position:absolute;right:-18px;bottom:-26px;width:210px;height:210px;color:#fff;opacity:.08;stroke-width:1.6;pointer-events:none}
     .svc-tint{background:linear-gradient(140deg,#FFFFFF 0%,#E7F0FC 100%)}
-    .svc-wide{grid-column:span 2;flex-direction:row;align-items:center;gap:18px;background:transparent;border-style:dashed;border-color:#C9D8EC}
+    .bento > .svc-row{grid-column:span 6}
+    .svc-row{flex-direction:row;align-items:center;gap:18px}
+    .svc-row .svc-icon{margin-bottom:0}
+    .svc-row .svc-text{flex:1;display:flex;flex-direction:column;gap:6px}
+    .svc-row .svc-cta{margin-top:0;padding-top:0}
+    .svc-wide{background:transparent;border-style:dashed;border-color:#C9D8EC}
     .svc-wide:hover{background:#fff}
-    .svc-wide .svc-icon{margin-bottom:0}
-    .svc-wide .svc-text{flex:1;display:flex;flex-direction:column;gap:6px}
-    .svc-wide .svc-cta{margin-top:0;padding-top:0}
 
     /* Como funciona */
     .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
@@ -263,10 +276,31 @@
     .step h3{margin:18px 0 8px;font-size:1.125rem;font-weight:700;font-stretch:106%}
     .step p{color:var(--texto);line-height:1.55;max-width:30ch}
 
-    /* Faixa de confiança */
-    .trust{position:relative;overflow:hidden;padding:64px 0;background:var(--night);color:#fff}
-    .trust::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-50deg,rgba(140,203,255,.05) 0 1px,transparent 1px 22px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
-    .trust-grid{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+    /* De São Paulo para todo o Brasil (mapa + confiança) */
+    .brasil{position:relative;overflow:hidden;padding:96px 0;color:#fff;background:radial-gradient(820px 540px at 76% 55%,#0B3C86 0%,rgba(11,60,134,0) 65%),var(--night)}
+    .brasil::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-50deg,rgba(140,203,255,.045) 0 1px,transparent 1px 22px);-webkit-mask-image:linear-gradient(90deg,#000,transparent 60%);mask-image:linear-gradient(90deg,#000,transparent 60%)}
+    .brasil-grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+    .brasil-copy h2{font-stretch:114%;font-weight:800;font-size:clamp(1.9rem,1.25rem + 2vw,2.75rem);line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+    .brasil-copy > p{margin-top:16px;max-width:46ch;font-size:1.0625rem;line-height:1.6;color:rgba(226,238,255,.84)}
+    .mapa-wrap{position:relative}
+    .mapa{width:100%;max-width:560px;height:auto;margin-inline:auto;overflow:visible}
+    .mapa-pontos{fill:none;stroke:rgba(140,203,255,.27);stroke-width:3.4;stroke-linecap:round}
+    .arco{fill:none;stroke:rgba(140,203,255,.55);stroke-width:1.1;stroke-dasharray:1;stroke-dashoffset:1}
+    .brasil.is-visible .arco{animation:desenhar 1.1s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--i) * 55ms)}
+    .capital{fill:#8CCBFF;opacity:.3}
+    .brasil.is-visible .capital{animation:acender .5s ease forwards;animation-delay:calc(var(--i) * 55ms + .9s)}
+    .no-js .arco{stroke-dashoffset:0}
+    .no-js .capital{opacity:1}
+    .js .mapa-pulsos{opacity:0;transition:opacity .6s ease}
+    .js .brasil.is-drawn .mapa-pulsos{opacity:1}
+    .sp-ponto{fill:#fff}
+    .sp-onda{fill:none;stroke:#8CCBFF;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:onda 2.6s ease-out infinite}
+    .sp-onda-2{animation-delay:1.3s}
+    .sp-nome{fill:#fff;font-family:var(--fonte);font-weight:700;font-size:15px;font-stretch:108%}
+    @keyframes desenhar{to{stroke-dashoffset:0}}
+    @keyframes acender{to{opacity:1}}
+    @keyframes onda{0%{transform:scale(1);opacity:.75}100%{transform:scale(3.4);opacity:0}}
+    .trust-grid{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
     .trust-item{display:flex;gap:14px;align-items:flex-start}
     .trust-ico{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(140,203,255,.12);color:var(--ceu)}
     .trust-item b{display:block;margin-bottom:4px;font-weight:700;font-size:16px}
@@ -347,6 +381,8 @@
     }
     @media (max-width:999px){
       .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .bento > .svc,.bento > .svc-third{grid-column:auto}
+      .bento > .svc-feature,.bento > .svc-row,.bento > .svc-wide-tablet{grid-column:1/-1}
       .footer-grid{grid-template-columns:1fr 1fr}
     }
     @media (max-width:899px){
@@ -361,6 +397,8 @@
       .step:not(:last-child)::after{transform:scaleY(0);transform-origin:top}
       .steps.is-visible .step:not(:last-child)::after,.no-js .step:not(:last-child)::after{transform:scaleY(1)}
       .trust-grid{grid-template-columns:1fr 1fr}
+      .brasil-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+      .mapa-wrap{order:-1;width:100%;max-width:440px;margin-inline:auto}
       .faq-grid{grid-template-columns:1fr;gap:28px}
       .contato-grid{grid-template-columns:minmax(0,1fr)}
       .cta-panel{padding:36px 28px}
@@ -371,7 +409,8 @@
     }
     @media (max-width:639px){
       .bento{grid-template-columns:minmax(0,1fr)}
-      .svc-feature,.svc-wide{grid-column:auto}
+      .bento > .svc,.bento > .svc-third,.bento > .svc-feature,.bento > .svc-row,.bento > .svc-wide-tablet{grid-column:1/-1}
+      .svc-group{margin-top:18px}
       .svc-feature{min-height:0;padding:26px}
       .svc:not(.svc-feature){display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:14px;row-gap:4px;align-items:start;padding:18px}
       .svc:not(.svc-feature) .svc-icon{grid-row:1 / span 3;width:42px;height:42px;margin:2px 0 0}
@@ -400,6 +439,12 @@
       .wa-tooltip{display:none}
       .brand{font-size:16px}
     }
+    @media (max-width:520px){
+      h1{font-stretch:105%}
+    }
+    @media (max-width:380px){
+      h1{font-size:2.1rem}
+    }
     @media (max-width:370px){
       .brand-name span{display:none}
     }
@@ -408,8 +453,11 @@
     @media (prefers-reduced-motion:reduce){
       html{scroll-behavior:auto}
       *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
-      .glow,.beam,.soft-glow,.cta-panel::before,.wa-float::before,.wa-float::after{animation:none!important}
+      .glow,.beam,.soft-glow,.cta-panel::before,.wa-float::before,.wa-float::after,.sp-onda{animation:none!important}
       .beam{opacity:.5}
+      .arco{stroke-dashoffset:0}
+      .capital{opacity:1}
+      .mapa-pulsos,.sp-onda{display:none}
     }
   </style>
 </head>
@@ -424,6 +472,10 @@
       <symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
       <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
       <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-car-front" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+      <symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-house-plus" viewBox="0 0 24 24"><path d="M13.22 2.416a2 2 0 0 0-2.511.057l-7 5.999A2 2 0 0 0 3 10v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7.354"/><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M15 6h6"/><path d="M18 3v6"/></symbol>
       <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
       <symbol id="i-credit-card" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></symbol>
       <symbol id="i-building" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol>
@@ -490,9 +542,9 @@
 
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-shield-check"/></svg>Crédito rápido, seguro e confiável</p>
-          <h1 id="hero-title">Soluções financeiras para <span class="h1-accent">você e sua empresa!</span></h1>
-          <p class="lead">Trabalhamos com instituições parceiras para buscar as melhores opções de crédito para o seu perfil, com atendimento humanizado pelo WhatsApp.</p>
+          <p class="badge"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg>Atendimento em todo o Brasil</p>
+          <h1 id="hero-title">Crédito sob medida <span class="h1-accent">para você.</span></h1>
+          <p class="lead">Buscamos entre as instituições parceiras a opção que mais combina com o seu perfil, com atendimento humano pelo WhatsApp do começo ao fim.</p>
           <div class="hero-actions">
             <a class="btn btn-ghost" data-wa="hero" target="_blank" rel="noopener noreferrer" href="https://wa.me/5511988447237?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20simula%C3%A7%C3%A3o%20de%20cr%C3%A9dito.">
               <svg class="i i-fill" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg>
@@ -535,22 +587,33 @@
                 <label for="email">E-mail</label>
                 <p class="err" id="email-err"></p>
               </div>
-              <div class="field">
+              <div class="field full">
+                <!-- O "value" de cada opção é o código que vai para o n8n/banco de dados (campo "produto").
+                     O texto da opção vai junto no campo "produto_nome". -->
                 <select id="produto" name="produto" required aria-describedby="produto-err">
                   <option value="" selected disabled>Selecione</option>
-                  <option value="FGTS">Antecipação FGTS</option>
-                  <option value="CONSIGNADO">Empréstimo Consignado</option>
-                  <option value="CREDITO_PESSOAL">Crédito Pessoal</option>
-                  <option value="VEICULO_REFINANCIAMENTO">Refinanciamento de Veículos</option>
-                  <option value="CARTAO_CONSIGNADO">Cartão Consignado</option>
-                  <option value="CREDITO_PJ">Crédito PJ / CNPJ</option>
-                  <option value="SEGUROS">Seguros</option>
-                  <option value="CONSORCIO">Consórcios</option>
+                  <optgroup label="Dinheiro na conta">
+                    <option value="FGTS">Antecipação do FGTS</option>
+                    <option value="CONSIGNADO">Empréstimo consignado</option>
+                    <option value="CARTAO_CONSIGNADO">Cartão consignado</option>
+                    <option value="CREDITO_PESSOAL">Crédito pessoal</option>
+                    <option value="VEICULO_REFINANCIAMENTO">Empréstimo com garantia de veículo</option>
+                    <option value="EMPRESTIMO_GARANTIA_IMOVEL">Empréstimo com garantia de imóvel</option>
+                  </optgroup>
+                  <optgroup label="Comprar veículo ou imóvel">
+                    <option value="FINANCIAMENTO_VEICULO">Financiamento de veículo</option>
+                    <option value="FINANCIAMENTO_IMOVEL">Financiamento de imóvel</option>
+                    <option value="CONSORCIO">Consórcio</option>
+                  </optgroup>
+                  <optgroup label="Outros serviços">
+                    <option value="CREDITO_PJ">Crédito para empresas (PJ e MEI)</option>
+                    <option value="SEGUROS">Seguros</option>
+                  </optgroup>
                 </select>
-                <label for="produto">Tipo de crédito</label>
+                <label for="produto">O que você precisa?</label>
                 <p class="err" id="produto-err"></p>
               </div>
-              <div class="field">
+              <div class="field full">
                 <input id="valor" name="valor" type="text" inputmode="numeric" autocomplete="off" placeholder=" " />
                 <label for="valor">Valor desejado (opcional)</label>
               </div>
@@ -598,6 +661,9 @@
             <div class="bank pan"><img src="assets/bancos/pan.png" alt="Banco PAN" width="150" height="76" loading="lazy" decoding="async" /></div>
             <div class="bank mercantil"><img src="assets/bancos/mercantil.png" alt="Mercantil" width="150" height="76" loading="lazy" decoding="async" /></div>
             <div class="bank bb"><img src="assets/bancos/banco-do-brasil.png" alt="Banco do Brasil" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank c6"><img src="assets/bancos/c6.png" alt="C6 Bank" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank facta"><img src="assets/bancos/facta.png" alt="Facta" width="150" height="76" loading="lazy" decoding="async" /></div>
+            <div class="bank crefisa"><img src="assets/bancos/crefisa.png" alt="Crefisa" width="150" height="76" loading="lazy" decoding="async" /></div>
           </div>
         </div>
         <p class="central"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-landmark"/></svg>Instituições reguladas pelo Banco Central do Brasil</p>
@@ -612,58 +678,81 @@
           <p>Escolha uma linha de crédito e o formulário já abre com ela selecionada.</p>
         </div>
         <div class="bento">
+          <h3 class="svc-group">Dinheiro na conta</h3>
           <article class="svc svc-feature svc-blue">
             <svg class="i svc-mark" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"/></svg>
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-banknote"/></svg></div>
-            <h3>Antecipação FGTS</h3>
+            <h4>Antecipação do FGTS</h4>
             <p>Antecipe seu saque-aniversário e tenha dinheiro na conta.</p>
             <a href="#simulacao" class="svc-cta product-cta" data-product="FGTS">Simular FGTS<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc svc-feature svc-tint">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-user"/></svg></div>
-            <h3>Empréstimo Consignado</h3>
+            <h4>Empréstimo consignado</h4>
             <p>Para aposentados, pensionistas e servidores públicos.</p>
             <a href="#simulacao" class="svc-cta product-cta" data-product="CONSIGNADO">Simular consignado<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-file-text"/></svg></div>
-            <h3>Crédito Pessoal</h3>
+            <h4>Crédito pessoal</h4>
             <p>Soluções rápidas para realizar seus planos com segurança.</p>
             <a href="#simulacao" class="svc-cta product-cta" data-product="CREDITO_PESSOAL">Simular crédito pessoal<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc">
-            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-car"/></svg></div>
-            <h3>Refinanciamento de Veículos</h3>
-            <p>Use o valor do seu veículo para obter crédito.</p>
-            <a href="#simulacao" class="svc-cta product-cta" data-product="VEICULO_REFINANCIAMENTO">Simular refinanciamento<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
-          </article>
-          <article class="svc">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-credit-card"/></svg></div>
-            <h3>Cartão Consignado</h3>
+            <h4>Cartão consignado</h4>
             <p>Mais praticidade e benefícios para o seu dia a dia.</p>
             <a href="#simulacao" class="svc-cta product-cta" data-product="CARTAO_CONSIGNADO">Consultar cartão<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-car"/></svg></div>
+            <h4>Empréstimo com garantia de veículo</h4>
+            <p>Use seu veículo como garantia e receba o dinheiro sem deixar de usá-lo.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="VEICULO_REFINANCIAMENTO">Simular garantia de veículo<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+          <article class="svc">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-house"/></svg></div>
+            <h4>Empréstimo com garantia de imóvel</h4>
+            <p>Use seu imóvel como garantia e tenha acesso a valores maiores e prazos mais longos.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="EMPRESTIMO_GARANTIA_IMOVEL">Simular garantia de imóvel<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+
+          <h3 class="svc-group">Comprar veículo ou imóvel</h3>
+          <article class="svc svc-third">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-car-front"/></svg></div>
+            <h4>Financiamento de veículo</h4>
+            <p>Crédito para comprar seu carro ou moto, novo ou usado.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="FINANCIAMENTO_VEICULO" aria-label="Simular financiamento de veículo">Simular financiamento<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+          <article class="svc svc-third">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-house-plus"/></svg></div>
+            <h4>Financiamento de imóvel</h4>
+            <p>Crédito para comprar sua casa ou apartamento.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="FINANCIAMENTO_IMOVEL" aria-label="Simular financiamento de imóvel">Simular financiamento<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+          <article class="svc svc-third svc-wide-tablet">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></div>
+            <h4>Consórcio</h4>
+            <p>Planeje e conquiste seus objetivos com parcelas acessíveis.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="CONSORCIO">Consultar consórcio<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+
+          <h3 class="svc-group">Outros serviços</h3>
+          <article class="svc svc-row svc-wide">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-building"/></svg></div>
-            <h3>Crédito PJ / CNPJ</h3>
-            <p>Linhas de crédito para empresas, MEI e profissionais.</p>
+            <div class="svc-text">
+              <h4>Crédito para empresas</h4>
+              <p>Linhas de crédito para empresas, MEI e profissionais.</p>
+            </div>
             <a href="#simulacao" class="svc-cta product-cta" data-product="CREDITO_PJ">Consultar crédito PJ<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
-          <article class="svc svc-wide">
+          <article class="svc svc-row svc-wide">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-umbrella"/></svg></div>
             <div class="svc-text">
-              <h3>Seguros</h3>
+              <h4>Seguros</h4>
               <p>Proteção completa para você, sua família e patrimônio.</p>
             </div>
             <a href="#simulacao" class="svc-cta product-cta" data-product="SEGUROS">Conhecer seguros<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
-          </article>
-          <article class="svc svc-wide">
-            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></div>
-            <div class="svc-text">
-              <h3>Consórcios</h3>
-              <p>Planeje e conquiste seus objetivos com parcelas acessíveis.</p>
-            </div>
-            <a href="#simulacao" class="svc-cta product-cta" data-product="CONSORCIO">Consultar consórcio<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
         </div>
       </div>
@@ -676,7 +765,7 @@
           <p>Do formulário à liberação, um especialista acompanha cada etapa com você.</p>
         </div>
         <ol class="steps" id="steps">
-          <li class="step"><span class="num">1</span><h3>Preencha seus dados</h3><p>Informe seus dados no formulário e escolha o tipo de crédito.</p></li>
+          <li class="step"><span class="num">1</span><h3>Preencha seus dados</h3><p>Informe seus dados no formulário e escolha o que você precisa.</p></li>
           <li class="step"><span class="num">2</span><h3>Análise especializada</h3><p>Faremos uma análise inicial e buscaremos as melhores opções.</p></li>
           <li class="step"><span class="num">3</span><h3>Contato via WhatsApp</h3><p>Entraremos em contato para apresentar as opções.</p></li>
           <li class="step"><span class="num">4</span><h3>Aprovação e liberação</h3><p>Com a aprovação, o crédito é liberado de forma rápida e segura.</p></li>
@@ -684,12 +773,36 @@
       </div>
     </section>
 
-    <section class="trust" aria-label="Por que confiar">
-      <div class="wrap trust-grid">
+    <section class="brasil" id="atendimento" aria-labelledby="brasil-title">
+      <div class="wrap brasil-grid">
+        <div class="brasil-copy">
+          <h2 id="brasil-title">De São Paulo para todo o Brasil.</h2>
+          <p>Nossa equipe fica em São Paulo e atende clientes de todos os estados pelo WhatsApp, sem você precisar sair de casa.</p>
+          <div class="trust-grid">
         <div class="trust-item"><div class="trust-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-shield-check"/></svg></div><div><b>Dados protegidos</b><span>Segurança e privacidade em primeiro lugar.</span></div></div>
         <div class="trust-item"><div class="trust-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></div><div><b>Sem pagamento antecipado</b><span>Não cobramos nada para fazer sua simulação.</span></div></div>
         <div class="trust-item"><div class="trust-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-badge-check"/></svg></div><div><b>Correspondente autorizado</b><span>Atendimento realizado por parceiro autorizado.</span></div></div>
         <div class="trust-item"><div class="trust-ico"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></div><div><b>Atendimento especializado</b><span>Crédito com responsabilidade e orientação.</span></div></div>
+          </div>
+        </div>
+        <div class="mapa-wrap">
+          <svg class="mapa" viewBox="0 0 560 573" role="img" aria-labelledby="mapa-titulo">
+            <title id="mapa-titulo">Mapa do Brasil com São Paulo conectado às capitais de todos os estados</title>
+            <defs>
+              <radialGradient id="brilho"><stop offset="0" stop-color="#F2FAFF"/><stop offset=".35" stop-color="#8CCBFF" stop-opacity=".9"/><stop offset="1" stop-color="#8CCBFF" stop-opacity="0"/></radialGradient>
+            </defs>
+            <path class="mapa-pontos" d="M201.8 27.1h0M144.0 36.2h0M175.5 36.2h0M186.0 36.2h0M196.5 36.2h0M207.0 36.2h0M322.5 36.2h0M149.2 45.3h0M159.8 45.3h0M170.2 45.3h0M180.8 45.3h0M191.2 45.3h0M201.8 45.3h0M317.2 45.3h0M154.5 54.4h0M165.0 54.4h0M175.5 54.4h0M186.0 54.4h0M196.5 54.4h0M312.0 54.4h0M322.5 54.4h0M107.2 63.5h0M159.8 63.5h0M170.2 63.5h0M180.8 63.5h0M191.2 63.5h0M201.8 63.5h0M243.8 63.5h0M264.8 63.5h0M275.2 63.5h0M285.8 63.5h0M296.2 63.5h0M306.8 63.5h0M317.2 63.5h0M327.8 63.5h0M81.0 72.6h0M91.5 72.6h0M102.0 72.6h0M144.0 72.6h0M154.5 72.6h0M165.0 72.6h0M175.5 72.6h0M186.0 72.6h0M196.5 72.6h0M207.0 72.6h0M217.5 72.6h0M228.0 72.6h0M238.5 72.6h0M249.0 72.6h0M259.5 72.6h0M270.0 72.6h0M280.5 72.6h0M291.0 72.6h0M301.5 72.6h0M312.0 72.6h0M322.5 72.6h0M333.0 72.6h0M75.8 81.7h0M86.2 81.7h0M96.8 81.7h0M107.2 81.7h0M117.8 81.7h0M128.2 81.7h0M138.8 81.7h0M149.2 81.7h0M159.8 81.7h0M170.2 81.7h0M180.8 81.7h0M191.2 81.7h0M201.8 81.7h0M212.2 81.7h0M222.8 81.7h0M233.2 81.7h0M243.8 81.7h0M254.2 81.7h0M264.8 81.7h0M275.2 81.7h0M285.8 81.7h0M296.2 81.7h0M306.8 81.7h0M317.2 81.7h0M327.8 81.7h0M81.0 90.7h0M91.5 90.7h0M102.0 90.7h0M112.5 90.7h0M123.0 90.7h0M133.5 90.7h0M144.0 90.7h0M154.5 90.7h0M165.0 90.7h0M175.5 90.7h0M186.0 90.7h0M196.5 90.7h0M207.0 90.7h0M217.5 90.7h0M228.0 90.7h0M238.5 90.7h0M249.0 90.7h0M259.5 90.7h0M270.0 90.7h0M280.5 90.7h0M291.0 90.7h0M301.5 90.7h0M312.0 90.7h0M322.5 90.7h0M343.5 90.7h0M86.2 99.8h0M96.8 99.8h0M107.2 99.8h0M117.8 99.8h0M128.2 99.8h0M138.8 99.8h0M149.2 99.8h0M159.8 99.8h0M170.2 99.8h0M180.8 99.8h0M191.2 99.8h0M201.8 99.8h0M212.2 99.8h0M222.8 99.8h0M233.2 99.8h0M243.8 99.8h0M254.2 99.8h0M264.8 99.8h0M275.2 99.8h0M285.8 99.8h0M296.2 99.8h0M306.8 99.8h0M338.2 99.8h0M348.8 99.8h0M81.0 108.9h0M91.5 108.9h0M102.0 108.9h0M112.5 108.9h0M123.0 108.9h0M133.5 108.9h0M144.0 108.9h0M154.5 108.9h0M165.0 108.9h0M175.5 108.9h0M186.0 108.9h0M196.5 108.9h0M207.0 108.9h0M217.5 108.9h0M228.0 108.9h0M238.5 108.9h0M249.0 108.9h0M259.5 108.9h0M270.0 108.9h0M280.5 108.9h0M291.0 108.9h0M301.5 108.9h0M312.0 108.9h0M322.5 108.9h0M333.0 108.9h0M343.5 108.9h0M354.0 108.9h0M364.5 108.9h0M375.0 108.9h0M385.5 108.9h0M396.0 108.9h0M406.5 108.9h0M86.2 118.0h0M96.8 118.0h0M107.2 118.0h0M117.8 118.0h0M128.2 118.0h0M138.8 118.0h0M149.2 118.0h0M159.8 118.0h0M170.2 118.0h0M180.8 118.0h0M191.2 118.0h0M201.8 118.0h0M212.2 118.0h0M222.8 118.0h0M233.2 118.0h0M243.8 118.0h0M254.2 118.0h0M264.8 118.0h0M275.2 118.0h0M285.8 118.0h0M296.2 118.0h0M306.8 118.0h0M317.2 118.0h0M327.8 118.0h0M338.2 118.0h0M359.2 118.0h0M369.8 118.0h0M380.2 118.0h0M390.8 118.0h0M401.2 118.0h0M411.8 118.0h0M81.0 127.1h0M91.5 127.1h0M102.0 127.1h0M112.5 127.1h0M123.0 127.1h0M133.5 127.1h0M144.0 127.1h0M154.5 127.1h0M165.0 127.1h0M175.5 127.1h0M186.0 127.1h0M196.5 127.1h0M207.0 127.1h0M217.5 127.1h0M228.0 127.1h0M238.5 127.1h0M249.0 127.1h0M259.5 127.1h0M270.0 127.1h0M280.5 127.1h0M291.0 127.1h0M301.5 127.1h0M312.0 127.1h0M322.5 127.1h0M333.0 127.1h0M343.5 127.1h0M354.0 127.1h0M364.5 127.1h0M375.0 127.1h0M385.5 127.1h0M396.0 127.1h0M406.5 127.1h0M427.5 127.1h0M75.8 136.2h0M86.2 136.2h0M96.8 136.2h0M107.2 136.2h0M117.8 136.2h0M128.2 136.2h0M138.8 136.2h0M149.2 136.2h0M159.8 136.2h0M170.2 136.2h0M180.8 136.2h0M191.2 136.2h0M201.8 136.2h0M212.2 136.2h0M222.8 136.2h0M233.2 136.2h0M243.8 136.2h0M254.2 136.2h0M264.8 136.2h0M275.2 136.2h0M285.8 136.2h0M296.2 136.2h0M306.8 136.2h0M317.2 136.2h0M327.8 136.2h0M338.2 136.2h0M348.8 136.2h0M359.2 136.2h0M369.8 136.2h0M380.2 136.2h0M390.8 136.2h0M401.2 136.2h0M411.8 136.2h0M422.2 136.2h0M432.8 136.2h0M443.2 136.2h0M453.8 136.2h0M464.2 136.2h0M474.8 136.2h0M81.0 145.3h0M91.5 145.3h0M102.0 145.3h0M112.5 145.3h0M123.0 145.3h0M133.5 145.3h0M144.0 145.3h0M154.5 145.3h0M165.0 145.3h0M175.5 145.3h0M186.0 145.3h0M196.5 145.3h0M207.0 145.3h0M217.5 145.3h0M228.0 145.3h0M238.5 145.3h0M249.0 145.3h0M259.5 145.3h0M270.0 145.3h0M280.5 145.3h0M291.0 145.3h0M301.5 145.3h0M312.0 145.3h0M322.5 145.3h0M333.0 145.3h0M343.5 145.3h0M354.0 145.3h0M364.5 145.3h0M375.0 145.3h0M385.5 145.3h0M396.0 145.3h0M406.5 145.3h0M417.0 145.3h0M427.5 145.3h0M438.0 145.3h0M448.5 145.3h0M459.0 145.3h0M469.5 145.3h0M480.0 145.3h0M490.5 145.3h0M44.2 154.4h0M54.8 154.4h0M65.2 154.4h0M75.8 154.4h0M86.2 154.4h0M96.8 154.4h0M107.2 154.4h0M117.8 154.4h0M128.2 154.4h0M138.8 154.4h0M149.2 154.4h0M159.8 154.4h0M170.2 154.4h0M180.8 154.4h0M191.2 154.4h0M201.8 154.4h0M212.2 154.4h0M222.8 154.4h0M233.2 154.4h0M243.8 154.4h0M254.2 154.4h0M264.8 154.4h0M275.2 154.4h0M285.8 154.4h0M296.2 154.4h0M306.8 154.4h0M317.2 154.4h0M327.8 154.4h0M338.2 154.4h0M348.8 154.4h0M359.2 154.4h0M369.8 154.4h0M380.2 154.4h0M390.8 154.4h0M401.2 154.4h0M411.8 154.4h0M422.2 154.4h0M432.8 154.4h0M443.2 154.4h0M453.8 154.4h0M464.2 154.4h0M474.8 154.4h0M485.2 154.4h0M495.8 154.4h0M39.0 163.5h0M49.5 163.5h0M60.0 163.5h0M70.5 163.5h0M81.0 163.5h0M91.5 163.5h0M102.0 163.5h0M112.5 163.5h0M123.0 163.5h0M133.5 163.5h0M144.0 163.5h0M154.5 163.5h0M165.0 163.5h0M175.5 163.5h0M186.0 163.5h0M196.5 163.5h0M207.0 163.5h0M217.5 163.5h0M228.0 163.5h0M238.5 163.5h0M249.0 163.5h0M259.5 163.5h0M270.0 163.5h0M280.5 163.5h0M291.0 163.5h0M301.5 163.5h0M312.0 163.5h0M322.5 163.5h0M333.0 163.5h0M343.5 163.5h0M354.0 163.5h0M364.5 163.5h0M375.0 163.5h0M385.5 163.5h0M396.0 163.5h0M406.5 163.5h0M417.0 163.5h0M427.5 163.5h0M438.0 163.5h0M448.5 163.5h0M459.0 163.5h0M469.5 163.5h0M480.0 163.5h0M490.5 163.5h0M501.0 163.5h0M511.5 163.5h0M522.0 163.5h0M532.5 163.5h0M33.8 172.6h0M44.2 172.6h0M54.8 172.6h0M65.2 172.6h0M75.8 172.6h0M86.2 172.6h0M96.8 172.6h0M107.2 172.6h0M117.8 172.6h0M128.2 172.6h0M138.8 172.6h0M149.2 172.6h0M159.8 172.6h0M170.2 172.6h0M180.8 172.6h0M191.2 172.6h0M201.8 172.6h0M212.2 172.6h0M222.8 172.6h0M233.2 172.6h0M243.8 172.6h0M254.2 172.6h0M264.8 172.6h0M275.2 172.6h0M285.8 172.6h0M296.2 172.6h0M306.8 172.6h0M317.2 172.6h0M327.8 172.6h0M338.2 172.6h0M348.8 172.6h0M359.2 172.6h0M369.8 172.6h0M380.2 172.6h0M390.8 172.6h0M401.2 172.6h0M411.8 172.6h0M422.2 172.6h0M432.8 172.6h0M443.2 172.6h0M453.8 172.6h0M464.2 172.6h0M474.8 172.6h0M485.2 172.6h0M495.8 172.6h0M506.2 172.6h0M516.8 172.6h0M527.2 172.6h0M28.5 181.7h0M39.0 181.7h0M49.5 181.7h0M60.0 181.7h0M70.5 181.7h0M81.0 181.7h0M91.5 181.7h0M102.0 181.7h0M112.5 181.7h0M123.0 181.7h0M133.5 181.7h0M144.0 181.7h0M154.5 181.7h0M165.0 181.7h0M175.5 181.7h0M186.0 181.7h0M196.5 181.7h0M207.0 181.7h0M217.5 181.7h0M228.0 181.7h0M238.5 181.7h0M249.0 181.7h0M259.5 181.7h0M270.0 181.7h0M280.5 181.7h0M291.0 181.7h0M301.5 181.7h0M312.0 181.7h0M322.5 181.7h0M333.0 181.7h0M343.5 181.7h0M354.0 181.7h0M364.5 181.7h0M375.0 181.7h0M385.5 181.7h0M396.0 181.7h0M406.5 181.7h0M417.0 181.7h0M427.5 181.7h0M438.0 181.7h0M448.5 181.7h0M459.0 181.7h0M469.5 181.7h0M480.0 181.7h0M490.5 181.7h0M501.0 181.7h0M511.5 181.7h0M522.0 181.7h0M532.5 181.7h0M23.2 190.8h0M33.8 190.8h0M44.2 190.8h0M54.8 190.8h0M65.2 190.8h0M75.8 190.8h0M86.2 190.8h0M96.8 190.8h0M107.2 190.8h0M117.8 190.8h0M128.2 190.8h0M138.8 190.8h0M149.2 190.8h0M159.8 190.8h0M170.2 190.8h0M180.8 190.8h0M191.2 190.8h0M201.8 190.8h0M212.2 190.8h0M222.8 190.8h0M233.2 190.8h0M243.8 190.8h0M254.2 190.8h0M264.8 190.8h0M275.2 190.8h0M285.8 190.8h0M296.2 190.8h0M306.8 190.8h0M317.2 190.8h0M327.8 190.8h0M338.2 190.8h0M348.8 190.8h0M359.2 190.8h0M369.8 190.8h0M380.2 190.8h0M390.8 190.8h0M401.2 190.8h0M411.8 190.8h0M422.2 190.8h0M432.8 190.8h0M443.2 190.8h0M453.8 190.8h0M464.2 190.8h0M474.8 190.8h0M485.2 190.8h0M495.8 190.8h0M506.2 190.8h0M516.8 190.8h0M527.2 190.8h0M537.8 190.8h0M28.5 199.9h0M39.0 199.9h0M49.5 199.9h0M60.0 199.9h0M70.5 199.9h0M81.0 199.9h0M91.5 199.9h0M102.0 199.9h0M112.5 199.9h0M123.0 199.9h0M133.5 199.9h0M144.0 199.9h0M154.5 199.9h0M165.0 199.9h0M175.5 199.9h0M186.0 199.9h0M196.5 199.9h0M207.0 199.9h0M217.5 199.9h0M228.0 199.9h0M238.5 199.9h0M249.0 199.9h0M259.5 199.9h0M270.0 199.9h0M280.5 199.9h0M291.0 199.9h0M301.5 199.9h0M312.0 199.9h0M322.5 199.9h0M333.0 199.9h0M343.5 199.9h0M354.0 199.9h0M364.5 199.9h0M375.0 199.9h0M385.5 199.9h0M396.0 199.9h0M406.5 199.9h0M417.0 199.9h0M427.5 199.9h0M438.0 199.9h0M448.5 199.9h0M459.0 199.9h0M469.5 199.9h0M480.0 199.9h0M490.5 199.9h0M501.0 199.9h0M511.5 199.9h0M522.0 199.9h0M532.5 199.9h0M33.8 209.0h0M44.2 209.0h0M54.8 209.0h0M65.2 209.0h0M75.8 209.0h0M86.2 209.0h0M96.8 209.0h0M107.2 209.0h0M117.8 209.0h0M128.2 209.0h0M138.8 209.0h0M149.2 209.0h0M159.8 209.0h0M170.2 209.0h0M180.8 209.0h0M191.2 209.0h0M201.8 209.0h0M212.2 209.0h0M222.8 209.0h0M233.2 209.0h0M243.8 209.0h0M254.2 209.0h0M264.8 209.0h0M275.2 209.0h0M285.8 209.0h0M296.2 209.0h0M306.8 209.0h0M317.2 209.0h0M327.8 209.0h0M338.2 209.0h0M348.8 209.0h0M359.2 209.0h0M369.8 209.0h0M380.2 209.0h0M390.8 209.0h0M401.2 209.0h0M411.8 209.0h0M422.2 209.0h0M432.8 209.0h0M443.2 209.0h0M453.8 209.0h0M464.2 209.0h0M474.8 209.0h0M485.2 209.0h0M495.8 209.0h0M506.2 209.0h0M516.8 209.0h0M527.2 209.0h0M537.8 209.0h0M39.0 218.0h0M49.5 218.0h0M60.0 218.0h0M70.5 218.0h0M81.0 218.0h0M91.5 218.0h0M102.0 218.0h0M112.5 218.0h0M123.0 218.0h0M133.5 218.0h0M144.0 218.0h0M154.5 218.0h0M165.0 218.0h0M175.5 218.0h0M186.0 218.0h0M196.5 218.0h0M207.0 218.0h0M217.5 218.0h0M228.0 218.0h0M238.5 218.0h0M249.0 218.0h0M259.5 218.0h0M270.0 218.0h0M280.5 218.0h0M291.0 218.0h0M301.5 218.0h0M312.0 218.0h0M322.5 218.0h0M333.0 218.0h0M343.5 218.0h0M354.0 218.0h0M364.5 218.0h0M375.0 218.0h0M385.5 218.0h0M396.0 218.0h0M406.5 218.0h0M417.0 218.0h0M427.5 218.0h0M438.0 218.0h0M448.5 218.0h0M459.0 218.0h0M469.5 218.0h0M480.0 218.0h0M490.5 218.0h0M501.0 218.0h0M511.5 218.0h0M522.0 218.0h0M532.5 218.0h0M44.2 227.1h0M54.8 227.1h0M65.2 227.1h0M75.8 227.1h0M86.2 227.1h0M96.8 227.1h0M107.2 227.1h0M138.8 227.1h0M149.2 227.1h0M159.8 227.1h0M170.2 227.1h0M180.8 227.1h0M191.2 227.1h0M201.8 227.1h0M212.2 227.1h0M222.8 227.1h0M233.2 227.1h0M243.8 227.1h0M254.2 227.1h0M264.8 227.1h0M275.2 227.1h0M285.8 227.1h0M296.2 227.1h0M306.8 227.1h0M317.2 227.1h0M327.8 227.1h0M338.2 227.1h0M348.8 227.1h0M359.2 227.1h0M369.8 227.1h0M380.2 227.1h0M390.8 227.1h0M401.2 227.1h0M411.8 227.1h0M422.2 227.1h0M432.8 227.1h0M443.2 227.1h0M453.8 227.1h0M464.2 227.1h0M474.8 227.1h0M485.2 227.1h0M495.8 227.1h0M506.2 227.1h0M516.8 227.1h0M70.5 236.2h0M81.0 236.2h0M91.5 236.2h0M102.0 236.2h0M133.5 236.2h0M144.0 236.2h0M154.5 236.2h0M165.0 236.2h0M175.5 236.2h0M186.0 236.2h0M196.5 236.2h0M207.0 236.2h0M217.5 236.2h0M228.0 236.2h0M238.5 236.2h0M249.0 236.2h0M259.5 236.2h0M270.0 236.2h0M280.5 236.2h0M291.0 236.2h0M301.5 236.2h0M312.0 236.2h0M322.5 236.2h0M333.0 236.2h0M343.5 236.2h0M354.0 236.2h0M364.5 236.2h0M375.0 236.2h0M385.5 236.2h0M396.0 236.2h0M406.5 236.2h0M417.0 236.2h0M427.5 236.2h0M438.0 236.2h0M448.5 236.2h0M459.0 236.2h0M469.5 236.2h0M480.0 236.2h0M490.5 236.2h0M501.0 236.2h0M511.5 236.2h0M138.8 245.3h0M149.2 245.3h0M159.8 245.3h0M170.2 245.3h0M180.8 245.3h0M191.2 245.3h0M201.8 245.3h0M212.2 245.3h0M222.8 245.3h0M233.2 245.3h0M243.8 245.3h0M254.2 245.3h0M264.8 245.3h0M275.2 245.3h0M285.8 245.3h0M296.2 245.3h0M306.8 245.3h0M317.2 245.3h0M327.8 245.3h0M338.2 245.3h0M348.8 245.3h0M359.2 245.3h0M369.8 245.3h0M380.2 245.3h0M390.8 245.3h0M401.2 245.3h0M411.8 245.3h0M422.2 245.3h0M432.8 245.3h0M443.2 245.3h0M453.8 245.3h0M464.2 245.3h0M474.8 245.3h0M485.2 245.3h0M495.8 245.3h0M506.2 245.3h0M144.0 254.4h0M154.5 254.4h0M165.0 254.4h0M175.5 254.4h0M186.0 254.4h0M196.5 254.4h0M207.0 254.4h0M217.5 254.4h0M228.0 254.4h0M238.5 254.4h0M249.0 254.4h0M259.5 254.4h0M270.0 254.4h0M280.5 254.4h0M291.0 254.4h0M301.5 254.4h0M312.0 254.4h0M322.5 254.4h0M333.0 254.4h0M343.5 254.4h0M354.0 254.4h0M364.5 254.4h0M375.0 254.4h0M385.5 254.4h0M396.0 254.4h0M406.5 254.4h0M417.0 254.4h0M427.5 254.4h0M438.0 254.4h0M448.5 254.4h0M459.0 254.4h0M469.5 254.4h0M480.0 254.4h0M490.5 254.4h0M501.0 254.4h0M159.8 263.5h0M170.2 263.5h0M180.8 263.5h0M191.2 263.5h0M201.8 263.5h0M212.2 263.5h0M222.8 263.5h0M233.2 263.5h0M243.8 263.5h0M254.2 263.5h0M264.8 263.5h0M275.2 263.5h0M285.8 263.5h0M296.2 263.5h0M306.8 263.5h0M317.2 263.5h0M327.8 263.5h0M338.2 263.5h0M348.8 263.5h0M359.2 263.5h0M369.8 263.5h0M380.2 263.5h0M390.8 263.5h0M401.2 263.5h0M411.8 263.5h0M422.2 263.5h0M432.8 263.5h0M443.2 263.5h0M453.8 263.5h0M464.2 263.5h0M474.8 263.5h0M485.2 263.5h0M495.8 263.5h0M186.0 272.6h0M196.5 272.6h0M207.0 272.6h0M217.5 272.6h0M228.0 272.6h0M238.5 272.6h0M249.0 272.6h0M259.5 272.6h0M270.0 272.6h0M280.5 272.6h0M291.0 272.6h0M301.5 272.6h0M312.0 272.6h0M322.5 272.6h0M333.0 272.6h0M343.5 272.6h0M354.0 272.6h0M364.5 272.6h0M375.0 272.6h0M385.5 272.6h0M396.0 272.6h0M406.5 272.6h0M417.0 272.6h0M427.5 272.6h0M438.0 272.6h0M448.5 272.6h0M459.0 272.6h0M469.5 272.6h0M480.0 272.6h0M201.8 281.7h0M212.2 281.7h0M222.8 281.7h0M233.2 281.7h0M243.8 281.7h0M254.2 281.7h0M264.8 281.7h0M275.2 281.7h0M285.8 281.7h0M296.2 281.7h0M306.8 281.7h0M317.2 281.7h0M327.8 281.7h0M338.2 281.7h0M348.8 281.7h0M359.2 281.7h0M369.8 281.7h0M380.2 281.7h0M390.8 281.7h0M401.2 281.7h0M411.8 281.7h0M422.2 281.7h0M432.8 281.7h0M443.2 281.7h0M453.8 281.7h0M464.2 281.7h0M474.8 281.7h0M485.2 281.7h0M207.0 290.8h0M217.5 290.8h0M228.0 290.8h0M238.5 290.8h0M249.0 290.8h0M259.5 290.8h0M270.0 290.8h0M280.5 290.8h0M291.0 290.8h0M301.5 290.8h0M312.0 290.8h0M322.5 290.8h0M333.0 290.8h0M343.5 290.8h0M354.0 290.8h0M364.5 290.8h0M375.0 290.8h0M385.5 290.8h0M396.0 290.8h0M406.5 290.8h0M417.0 290.8h0M427.5 290.8h0M438.0 290.8h0M448.5 290.8h0M459.0 290.8h0M469.5 290.8h0M480.0 290.8h0M201.8 299.9h0M212.2 299.9h0M222.8 299.9h0M233.2 299.9h0M243.8 299.9h0M254.2 299.9h0M264.8 299.9h0M275.2 299.9h0M285.8 299.9h0M296.2 299.9h0M306.8 299.9h0M317.2 299.9h0M327.8 299.9h0M338.2 299.9h0M348.8 299.9h0M359.2 299.9h0M369.8 299.9h0M380.2 299.9h0M390.8 299.9h0M401.2 299.9h0M411.8 299.9h0M422.2 299.9h0M432.8 299.9h0M443.2 299.9h0M453.8 299.9h0M464.2 299.9h0M474.8 299.9h0M485.2 299.9h0M207.0 309.0h0M217.5 309.0h0M228.0 309.0h0M238.5 309.0h0M249.0 309.0h0M259.5 309.0h0M270.0 309.0h0M280.5 309.0h0M291.0 309.0h0M301.5 309.0h0M312.0 309.0h0M322.5 309.0h0M333.0 309.0h0M343.5 309.0h0M354.0 309.0h0M364.5 309.0h0M375.0 309.0h0M385.5 309.0h0M396.0 309.0h0M406.5 309.0h0M417.0 309.0h0M427.5 309.0h0M438.0 309.0h0M448.5 309.0h0M459.0 309.0h0M469.5 309.0h0M480.0 309.0h0M233.2 318.1h0M243.8 318.1h0M254.2 318.1h0M264.8 318.1h0M275.2 318.1h0M285.8 318.1h0M296.2 318.1h0M306.8 318.1h0M317.2 318.1h0M327.8 318.1h0M338.2 318.1h0M348.8 318.1h0M359.2 318.1h0M369.8 318.1h0M380.2 318.1h0M390.8 318.1h0M401.2 318.1h0M411.8 318.1h0M422.2 318.1h0M432.8 318.1h0M443.2 318.1h0M453.8 318.1h0M464.2 318.1h0M474.8 318.1h0M228.0 327.2h0M238.5 327.2h0M249.0 327.2h0M259.5 327.2h0M270.0 327.2h0M280.5 327.2h0M291.0 327.2h0M301.5 327.2h0M312.0 327.2h0M322.5 327.2h0M333.0 327.2h0M343.5 327.2h0M354.0 327.2h0M364.5 327.2h0M375.0 327.2h0M385.5 327.2h0M396.0 327.2h0M406.5 327.2h0M417.0 327.2h0M427.5 327.2h0M438.0 327.2h0M448.5 327.2h0M459.0 327.2h0M469.5 327.2h0M480.0 327.2h0M243.8 336.3h0M254.2 336.3h0M264.8 336.3h0M275.2 336.3h0M285.8 336.3h0M296.2 336.3h0M306.8 336.3h0M317.2 336.3h0M327.8 336.3h0M338.2 336.3h0M348.8 336.3h0M359.2 336.3h0M369.8 336.3h0M380.2 336.3h0M390.8 336.3h0M401.2 336.3h0M411.8 336.3h0M422.2 336.3h0M432.8 336.3h0M443.2 336.3h0M453.8 336.3h0M464.2 336.3h0M474.8 336.3h0M238.5 345.3h0M249.0 345.3h0M259.5 345.3h0M270.0 345.3h0M280.5 345.3h0M291.0 345.3h0M301.5 345.3h0M312.0 345.3h0M322.5 345.3h0M333.0 345.3h0M343.5 345.3h0M354.0 345.3h0M364.5 345.3h0M375.0 345.3h0M385.5 345.3h0M396.0 345.3h0M406.5 345.3h0M417.0 345.3h0M427.5 345.3h0M438.0 345.3h0M448.5 345.3h0M459.0 345.3h0M469.5 345.3h0M243.8 354.4h0M254.2 354.4h0M264.8 354.4h0M275.2 354.4h0M285.8 354.4h0M296.2 354.4h0M306.8 354.4h0M317.2 354.4h0M327.8 354.4h0M338.2 354.4h0M348.8 354.4h0M359.2 354.4h0M369.8 354.4h0M380.2 354.4h0M390.8 354.4h0M401.2 354.4h0M411.8 354.4h0M422.2 354.4h0M432.8 354.4h0M443.2 354.4h0M453.8 354.4h0M464.2 354.4h0M474.8 354.4h0M238.5 363.5h0M249.0 363.5h0M259.5 363.5h0M270.0 363.5h0M280.5 363.5h0M291.0 363.5h0M301.5 363.5h0M312.0 363.5h0M322.5 363.5h0M333.0 363.5h0M343.5 363.5h0M354.0 363.5h0M364.5 363.5h0M375.0 363.5h0M385.5 363.5h0M396.0 363.5h0M406.5 363.5h0M417.0 363.5h0M427.5 363.5h0M438.0 363.5h0M448.5 363.5h0M459.0 363.5h0M469.5 363.5h0M233.2 372.6h0M243.8 372.6h0M254.2 372.6h0M264.8 372.6h0M275.2 372.6h0M285.8 372.6h0M296.2 372.6h0M306.8 372.6h0M317.2 372.6h0M327.8 372.6h0M338.2 372.6h0M348.8 372.6h0M359.2 372.6h0M369.8 372.6h0M380.2 372.6h0M390.8 372.6h0M401.2 372.6h0M411.8 372.6h0M422.2 372.6h0M432.8 372.6h0M443.2 372.6h0M453.8 372.6h0M464.2 372.6h0M238.5 381.7h0M249.0 381.7h0M259.5 381.7h0M270.0 381.7h0M280.5 381.7h0M291.0 381.7h0M301.5 381.7h0M312.0 381.7h0M322.5 381.7h0M333.0 381.7h0M343.5 381.7h0M354.0 381.7h0M364.5 381.7h0M375.0 381.7h0M385.5 381.7h0M396.0 381.7h0M406.5 381.7h0M417.0 381.7h0M427.5 381.7h0M438.0 381.7h0M448.5 381.7h0M459.0 381.7h0M233.2 390.8h0M243.8 390.8h0M254.2 390.8h0M264.8 390.8h0M275.2 390.8h0M285.8 390.8h0M296.2 390.8h0M306.8 390.8h0M317.2 390.8h0M327.8 390.8h0M338.2 390.8h0M348.8 390.8h0M359.2 390.8h0M369.8 390.8h0M380.2 390.8h0M390.8 390.8h0M401.2 390.8h0M411.8 390.8h0M422.2 390.8h0M432.8 390.8h0M443.2 390.8h0M453.8 390.8h0M270.0 399.9h0M280.5 399.9h0M291.0 399.9h0M301.5 399.9h0M312.0 399.9h0M322.5 399.9h0M333.0 399.9h0M343.5 399.9h0M354.0 399.9h0M364.5 399.9h0M375.0 399.9h0M385.5 399.9h0M396.0 399.9h0M406.5 399.9h0M417.0 399.9h0M427.5 399.9h0M438.0 399.9h0M264.8 409.0h0M275.2 409.0h0M285.8 409.0h0M296.2 409.0h0M306.8 409.0h0M317.2 409.0h0M327.8 409.0h0M338.2 409.0h0M348.8 409.0h0M359.2 409.0h0M369.8 409.0h0M380.2 409.0h0M390.8 409.0h0M401.2 409.0h0M270.0 418.1h0M280.5 418.1h0M291.0 418.1h0M301.5 418.1h0M312.0 418.1h0M322.5 418.1h0M333.0 418.1h0M343.5 418.1h0M354.0 418.1h0M364.5 418.1h0M375.0 418.1h0M385.5 418.1h0M285.8 427.2h0M296.2 427.2h0M306.8 427.2h0M317.2 427.2h0M327.8 427.2h0M338.2 427.2h0M348.8 427.2h0M359.2 427.2h0M369.8 427.2h0M280.5 436.3h0M291.0 436.3h0M301.5 436.3h0M312.0 436.3h0M322.5 436.3h0M333.0 436.3h0M343.5 436.3h0M354.0 436.3h0M364.5 436.3h0M296.2 445.4h0M306.8 445.4h0M317.2 445.4h0M327.8 445.4h0M338.2 445.4h0M348.8 445.4h0M291.0 454.5h0M301.5 454.5h0M312.0 454.5h0M322.5 454.5h0M333.0 454.5h0M343.5 454.5h0M354.0 454.5h0M296.2 463.6h0M306.8 463.6h0M317.2 463.6h0M327.8 463.6h0M338.2 463.6h0M348.8 463.6h0M280.5 472.7h0M291.0 472.7h0M301.5 472.7h0M312.0 472.7h0M322.5 472.7h0M333.0 472.7h0M343.5 472.7h0M354.0 472.7h0M264.8 481.7h0M275.2 481.7h0M285.8 481.7h0M296.2 481.7h0M306.8 481.7h0M317.2 481.7h0M327.8 481.7h0M338.2 481.7h0M348.8 481.7h0M259.5 490.8h0M270.0 490.8h0M280.5 490.8h0M291.0 490.8h0M301.5 490.8h0M312.0 490.8h0M322.5 490.8h0M333.0 490.8h0M343.5 490.8h0M254.2 499.9h0M264.8 499.9h0M275.2 499.9h0M285.8 499.9h0M296.2 499.9h0M306.8 499.9h0M317.2 499.9h0M327.8 499.9h0M338.2 499.9h0M259.5 509.0h0M270.0 509.0h0M280.5 509.0h0M291.0 509.0h0M301.5 509.0h0M312.0 509.0h0M322.5 509.0h0M333.0 509.0h0M275.2 518.1h0M285.8 518.1h0M296.2 518.1h0M306.8 518.1h0M317.2 518.1h0M327.8 518.1h0M280.5 527.2h0M291.0 527.2h0M301.5 527.2h0M296.2 536.3h0M306.8 536.3h0M301.5 545.4h0"/>
+            <g class="mapa-arcos"><path id="arco-PR" class="arco" pathLength="1" style="--i:0" d="M383.9 414.9Q361.1 420.8 348.6 440.8"/><path id="arco-RJ" class="arco" pathLength="1" style="--i:1" d="M383.9 414.9Q405.3 401.3 430.2 406.1"/><path id="arco-SC" class="arco" pathLength="1" style="--i:2" d="M383.9 414.9Q359.9 437.7 358.3 470.7"/><path id="arco-MG" class="arco" pathLength="1" style="--i:3" d="M383.9 414.9Q391.9 382.7 419.9 364.9"/><path id="arco-ES" class="arco" pathLength="1" style="--i:4" d="M383.9 414.9Q417.1 375.9 468.0 370.4"/><path id="arco-GO" class="arco" pathLength="1" style="--i:5" d="M383.9 414.9Q385.3 360.6 348.8 320.4"/><path id="arco-DF" class="arco" pathLength="1" style="--i:6" d="M383.9 414.9Q397.0 358.1 367.2 308.0"/><path id="arco-RS" class="arco" pathLength="1" style="--i:7" d="M383.9 414.9Q335.3 447.3 322.4 504.2"/><path id="arco-MS" class="arco" pathLength="1" style="--i:8" d="M383.9 414.9Q339.1 372.2 277.1 372.2"/><path id="arco-MT" class="arco" pathLength="1" style="--i:9" d="M383.9 414.9Q342.5 334.8 257.3 305.4"/><path id="arco-BA" class="arco" pathLength="1" style="--i:10" d="M383.9 414.9Q409.1 320.3 492.6 269.1"/><path id="arco-TO" class="arco" pathLength="1" style="--i:11" d="M383.9 414.9Q409.4 318.3 361.2 230.7"/><path id="arco-SE" class="arco" pathLength="1" style="--i:12" d="M383.9 414.9Q413.0 302.3 511.7 240.8"/><path id="arco-AL" class="arco" pathLength="1" style="--i:13" d="M383.9 414.9Q418.5 290.0 529.7 223.4"/><path id="arco-PI" class="arco" pathLength="1" style="--i:14" d="M383.9 414.9Q358.7 277.5 435.1 160.6"/><path id="arco-PE" class="arco" pathLength="1" style="--i:15" d="M383.9 414.9Q419.8 276.7 541.0 201.4"/><path id="arco-PB" class="arco" pathLength="1" style="--i:16" d="M383.9 414.9Q417.3 270.3 541.3 188.5"/><path id="arco-RN" class="arco" pathLength="1" style="--i:17" d="M383.9 414.9Q411.3 262.0 536.6 170.2"/><path id="arco-MA" class="arco" pathLength="1" style="--i:18" d="M383.9 414.9Q341.6 263.9 415.1 125.3"/><path id="arco-CE" class="arco" pathLength="1" style="--i:19" d="M383.9 414.9Q383.5 256.7 492.4 141.8"/><path id="arco-PA" class="arco" pathLength="1" style="--i:20" d="M383.9 414.9Q432.4 257.8 359.1 110.6"/><path id="arco-RO" class="arco" pathLength="1" style="--i:21" d="M383.9 414.9Q309.2 266.9 153.0 211.1"/><path id="arco-AP" class="arco" pathLength="1" style="--i:22" d="M383.9 414.9Q419.2 240.6 324.6 90.0"/><path id="arco-AM" class="arco" pathLength="1" style="--i:23" d="M383.9 414.9Q350.7 238.4 204.9 133.4"/><path id="arco-AC" class="arco" pathLength="1" style="--i:24" d="M383.9 414.9Q279.8 264.7 100.8 227.8"/><path id="arco-RR" class="arco" pathLength="1" style="--i:25" d="M383.9 414.9Q362.7 195.7 196.2 51.6"/></g>
+            <g class="mapa-capitais"><circle class="capital" style="--i:0" cx="348.6" cy="440.8" r="2.6"><title>Curitiba (PR)</title></circle><circle class="capital" style="--i:1" cx="430.2" cy="406.1" r="2.6"><title>Rio de Janeiro (RJ)</title></circle><circle class="capital" style="--i:2" cx="358.3" cy="470.7" r="2.6"><title>Florianópolis (SC)</title></circle><circle class="capital" style="--i:3" cx="419.9" cy="364.9" r="2.6"><title>Belo Horizonte (MG)</title></circle><circle class="capital" style="--i:4" cx="468.0" cy="370.4" r="2.6"><title>Vitória (ES)</title></circle><circle class="capital" style="--i:5" cx="348.8" cy="320.4" r="2.6"><title>Goiânia (GO)</title></circle><circle class="capital" style="--i:6" cx="367.2" cy="308.0" r="2.6"><title>Brasília (DF)</title></circle><circle class="capital" style="--i:7" cx="322.4" cy="504.2" r="2.6"><title>Porto Alegre (RS)</title></circle><circle class="capital" style="--i:8" cx="277.1" cy="372.2" r="2.6"><title>Campo Grande (MS)</title></circle><circle class="capital" style="--i:9" cx="257.3" cy="305.4" r="2.6"><title>Cuiabá (MT)</title></circle><circle class="capital" style="--i:10" cx="492.6" cy="269.1" r="2.6"><title>Salvador (BA)</title></circle><circle class="capital" style="--i:11" cx="361.2" cy="230.7" r="2.6"><title>Palmas (TO)</title></circle><circle class="capital" style="--i:12" cx="511.7" cy="240.8" r="2.6"><title>Aracaju (SE)</title></circle><circle class="capital" style="--i:13" cx="529.7" cy="223.4" r="2.6"><title>Maceió (AL)</title></circle><circle class="capital" style="--i:14" cx="435.1" cy="160.6" r="2.6"><title>Teresina (PI)</title></circle><circle class="capital" style="--i:15" cx="541.0" cy="201.4" r="2.6"><title>Recife (PE)</title></circle><circle class="capital" style="--i:16" cx="541.3" cy="188.5" r="2.6"><title>João Pessoa (PB)</title></circle><circle class="capital" style="--i:17" cx="536.6" cy="170.2" r="2.6"><title>Natal (RN)</title></circle><circle class="capital" style="--i:18" cx="415.1" cy="125.3" r="2.6"><title>São Luís (MA)</title></circle><circle class="capital" style="--i:19" cx="492.4" cy="141.8" r="2.6"><title>Fortaleza (CE)</title></circle><circle class="capital" style="--i:20" cx="359.1" cy="110.6" r="2.6"><title>Belém (PA)</title></circle><circle class="capital" style="--i:21" cx="153.0" cy="211.1" r="2.6"><title>Porto Velho (RO)</title></circle><circle class="capital" style="--i:22" cx="324.6" cy="90.0" r="2.6"><title>Macapá (AP)</title></circle><circle class="capital" style="--i:23" cx="204.9" cy="133.4" r="2.6"><title>Manaus (AM)</title></circle><circle class="capital" style="--i:24" cx="100.8" cy="227.8" r="2.6"><title>Rio Branco (AC)</title></circle><circle class="capital" style="--i:25" cx="196.2" cy="51.6" r="2.6"><title>Boa Vista (RR)</title></circle></g>
+            <g class="mapa-pulsos"><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-0.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-PR"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-0.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-0.20s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-RJ"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-0.20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-0.40s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-SC"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-0.40s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-0.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-MG"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-0.60s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-0.80s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-ES"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-0.80s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-1.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-GO"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-1.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-1.20s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-DF"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-1.20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-1.40s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-RS"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-1.40s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-1.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-MS"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-1.60s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-1.80s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-MT"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-1.80s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-2.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-BA"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-2.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-2.20s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-TO"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-2.20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-2.40s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-SE"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-2.40s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-2.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-AL"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-2.60s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-2.80s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-PI"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-2.80s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-3.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-PE"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-3.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-3.20s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-PB"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-3.20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-3.40s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-RN"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-3.40s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-3.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-MA"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-3.60s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-3.80s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-CE"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-3.80s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-4.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-PA"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-4.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-4.20s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-RO"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-4.20s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-4.40s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-AP"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-4.40s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-4.60s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-AM"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-4.60s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-4.80s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-AC"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-4.80s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle><circle class="pulso" r="5" fill="url(#brilho)" opacity="0"><animateMotion dur="5.2s" begin="-5.00s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;0.62;1"><mpath href="#arco-RR"/></animateMotion><animate attributeName="opacity" dur="5.2s" begin="-5.00s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.08;0.55;0.62;1"/></circle></g>
+            <g class="mapa-sp">
+              <circle class="sp-onda" cx="383.9" cy="414.9" r="6"/>
+              <circle class="sp-onda sp-onda-2" cx="383.9" cy="414.9" r="6"/>
+              <circle class="sp-ponto" cx="383.9" cy="414.9" r="5.5"/>
+              <text class="sp-nome" x="395.9" y="432.9">São Paulo</text>
+            </g>
+          </svg>
+        </div>
       </div>
     </section>
 
@@ -704,6 +817,10 @@
           <details class="faq-item">
             <summary>Preciso pagar alguma coisa para simular?<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></summary>
             <p class="faq-a">Não. A simulação é gratuita e a Azul Empréstimos nunca solicita pagamento antecipado para liberar crédito. Se alguém pedir depósito ou taxa antes da liberação, não pague e fale com a gente.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Qual é a diferença entre financiamento e empréstimo com garantia?<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></summary>
+            <p class="faq-a">No financiamento, o crédito serve para comprar um veículo ou um imóvel. No empréstimo com garantia, você usa um veículo ou imóvel que já está no seu nome como garantia e recebe o dinheiro para usar como quiser, sem deixar de usar o bem.</p>
           </details>
           <details class="faq-item">
             <summary>Quem aprova o crédito?<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></summary>
@@ -756,7 +873,7 @@
           <img class="brand-logo" src="assets/favicon.PNG" width="38" height="38" alt="" loading="lazy" />
           <span class="brand-name">Azul <span>Empréstimos</span></span>
         </a>
-        <p>Soluções financeiras inteligentes para você e sua empresa realizarem mais.</p>
+        <p>Crédito sob medida para você, com atendimento humano pelo WhatsApp em todo o Brasil.</p>
       </div>
       <nav aria-label="Rodapé">
         <h2>Navegação</h2>
@@ -772,11 +889,12 @@
       <div>
         <h2>Serviços</h2>
         <ul>
-          <li><a href="#simulacao" class="product-cta" data-product="FGTS">Antecipação FGTS</a></li>
-          <li><a href="#simulacao" class="product-cta" data-product="CONSIGNADO">Empréstimo Consignado</a></li>
-          <li><a href="#simulacao" class="product-cta" data-product="CREDITO_PESSOAL">Crédito Pessoal</a></li>
-          <li><a href="#simulacao" class="product-cta" data-product="CREDITO_PJ">Crédito PJ / CNPJ</a></li>
-          <li><a href="#simulacao" class="product-cta" data-product="CONSORCIO">Consórcios e Seguros</a></li>
+          <li><a href="#simulacao" class="product-cta" data-product="FGTS">Antecipação do FGTS</a></li>
+          <li><a href="#simulacao" class="product-cta" data-product="CONSIGNADO">Empréstimo consignado</a></li>
+          <li><a href="#simulacao" class="product-cta" data-product="CREDITO_PESSOAL">Crédito pessoal</a></li>
+          <li><a href="#servicos">Empréstimo com garantia</a></li>
+          <li><a href="#servicos">Financiamento de veículo e imóvel</a></li>
+          <li><a href="#servicos">Consórcio e seguros</a></li>
         </ul>
       </div>
       <div>
@@ -785,6 +903,7 @@
           <li><svg class="i i-fill" aria-hidden="true" focusable="false"><use href="#i-whatsapp"/></svg><a data-wa="rodape" target="_blank" rel="noopener noreferrer" href="https://wa.me/5511988447237?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20simula%C3%A7%C3%A3o%20de%20cr%C3%A9dito.">(11) 98844-7237</a></li>
           <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-mail"/></svg><a href="mailto:contato@azulemprestimosabc.com.br">contato@azulemprestimosabc.com.br</a></li>
           <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-clock"/></svg><span>Segunda a sexta: 8h às 18h<br />Sábado: 8h às 13h</span></li>
+          <li><svg class="i" aria-hidden="true" focusable="false"><use href="#i-map-pin"/></svg><span>São Paulo, SP<br />Atendimento em todo o Brasil</span></li>
         </ul>
       </div>
     </div>
@@ -940,6 +1059,8 @@
     (function faixaDeLogos() {
       const faixa = $("#marquee"), trilho = $("#marqueeTrack");
       if (!faixa || !trilho || reduzMovimento) return;
+      // A velocidade fica a mesma não importa quantos bancos existam (cerca de 4,75 s por logo)
+      trilho.style.animationDuration = (trilho.children.length * 4.75).toFixed(1) + "s";
       Array.from(trilho.children).forEach((item) => {
         const copia = item.cloneNode(true);
         copia.setAttribute("aria-hidden", "true");
@@ -959,6 +1080,32 @@
         entradas.forEach((en) => { if (en.isIntersecting) { lista.classList.add("is-visible"); io.disconnect(); } });
       }, { threshold: 0.35 });
       io.observe(lista);
+    })();
+
+    // ---------- Mapa do Brasil: os arcos saem de SP quando a seção aparece ----------
+    (function mapaBrasil() {
+      const secao = $("#atendimento");
+      const svg = $(".mapa");
+      if (!secao || !svg) return;
+      const podePausar = typeof svg.pauseAnimations === "function";
+      if (podePausar) svg.pauseAnimations(); // os pulsos só começam depois que os arcos aparecem
+      let desenhado = false;
+      const mostrar = () => {
+        secao.classList.add("is-visible");
+        if (desenhado) return;
+        desenhado = true;
+        setTimeout(() => {
+          secao.classList.add("is-drawn");
+          if (podePausar && !reduzMovimento) svg.unpauseAnimations();
+        }, reduzMovimento ? 0 : 1900);
+      };
+      if (!("IntersectionObserver" in window)) { mostrar(); return; }
+      new IntersectionObserver(([en]) => {
+        if (en.isIntersecting) mostrar();
+        if (podePausar && desenhado && !reduzMovimento) {
+          en.isIntersecting ? svg.unpauseAnimations() : svg.pauseAnimations(); // economiza bateria fora da tela
+        }
+      }, { threshold: 0.2 }).observe(secao);
     })();
 
     // ---------- Balão do WhatsApp ----------
@@ -1067,7 +1214,7 @@
       },
       telefone: () => telValido(limparTel(campos.telefone.value)) ? "" : "Informe o WhatsApp com DDD, por exemplo (11) 91234-5678.",
       email: () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(campos.email.value.trim()) ? "" : "Informe um e-mail válido, por exemplo nome@email.com.",
-      produto: () => campos.produto.value ? "" : "Escolha o tipo de crédito.",
+      produto: () => campos.produto.value ? "" : "Escolha o que você precisa.",
       consentimento: () => campos.consentimento.checked ? "" : "Marque a autorização para continuarmos com a simulação."
     };
 
@@ -1121,7 +1268,7 @@
       "Olá! Acabei de preencher a simulação no site da Azul Empréstimos.",
       "",
       `Nome: ${dados.nome}`,
-      `Tipo de crédito: ${dados.produto_nome}`,
+      `Tenho interesse em: ${dados.produto_nome}`,
       `Valor desejado: ${dados.valor || "Não informado"}`
     ].join("\n");
 
