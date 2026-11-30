@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Azul Empréstimos | Simulação de crédito FGTS, consignado e pessoal</title>
-  <meta name="description" content="Antecipação do FGTS, consignado, crédito pessoal, empréstimo com garantia e financiamento de veículo e imóvel. Atendimento pelo WhatsApp em todo o Brasil." />
+  <title>Azul Empréstimos | Simulação de FGTS, consignado CLT e INSS</title>
+  <meta name="description" content="Antecipação do FGTS, consignado CLT (Crédito do Trabalhador), consignado INSS e servidor, crédito pessoal, empréstimo com garantia e financiamento. Atendimento pelo WhatsApp em todo o Brasil." />
   <link rel="canonical" href="https://azulemprestimosabc.com.br/" />
   <meta name="theme-color" content="#04162F" />
 
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="Azul Empréstimos" />
   <meta property="og:title" content="Azul Empréstimos | Simulação de crédito" />
-  <meta property="og:description" content="Crédito sob medida: FGTS, consignado, empréstimo com garantia e financiamento, com atendimento humano pelo WhatsApp. Não cobramos nada antecipado." />
+  <meta property="og:description" content="Crédito sob medida: FGTS, consignado CLT e INSS, empréstimo com garantia e financiamento, com atendimento humano pelo WhatsApp. Não cobramos nada antecipado." />
   <meta property="og:url" content="https://azulemprestimosabc.com.br/" />
   <meta property="og:image" content="https://azulemprestimosabc.com.br/assets/favicon.PNG" />
 
@@ -156,6 +156,7 @@
     .field input,.field select{width:100%;height:58px;padding:22px 14px 7px;border:1px solid #CFDAEA;border-radius:12px;background:#fff;font-size:16px;color:var(--tinta);outline:none;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
     .field select{padding-right:42px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233E5170' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/18px}
     .field label{position:absolute;left:15px;top:19px;font-size:15.5px;color:#5A6B86;pointer-events:none;transition:top .18s ease,font-size .18s ease,color .18s ease}
+    .field select{text-overflow:ellipsis;white-space:nowrap;overflow:hidden}
     .field input:focus + label,.field input:not(:placeholder-shown) + label,.field select + label{top:8px;font-size:12px;font-weight:600;color:#4A5D7C}
     .field input:focus,.field select:focus{border-color:var(--azul-vivo);box-shadow:0 0 0 4px rgba(124,196,255,.35)}
     .field.invalid input,.field.invalid select{border-color:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}
@@ -238,7 +239,7 @@
     .svc-cta{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:6px;width:max-content;max-width:100%;font-weight:700;font-size:15px;color:var(--azul-vivo)}
     .svc-cta .i{width:17px;height:17px;transition:transform .2s ease}
     .svc-cta:hover .i{transform:translateX(3px)}
-    .bento > .svc-feature{grid-column:span 6}
+    .bento > .svc-feature{grid-column:span 4}
     .svc-feature{min-height:260px;padding:32px}
     .svc-feature h4{font-size:clamp(1.45rem,1.1rem + 1vw,1.8rem);font-stretch:114%;font-weight:800;letter-spacing:-.015em}
     .svc-feature p{font-size:1.0625rem;max-width:40ch}
@@ -385,6 +386,7 @@
       .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
       .bento > .svc,.bento > .svc-third{grid-column:auto}
       .bento > .svc-feature,.bento > .svc-row,.bento > .svc-wide-tablet{grid-column:1/-1}
+      .bento > .svc-feature + .svc-feature{grid-column:auto} /* FGTS na linha inteira, os dois consignados lado a lado */
       .footer-grid{grid-template-columns:1fr 1fr}
     }
     @media (max-width:899px){
@@ -473,6 +475,7 @@
       <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
       <symbol id="i-banknote" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
       <symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
       <symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
       <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
       <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
@@ -596,7 +599,8 @@
                   <option value="" selected disabled>Selecione</option>
                   <optgroup label="Dinheiro na conta">
                     <option value="FGTS">Antecipação do FGTS</option>
-                    <option value="CONSIGNADO">Empréstimo consignado</option>
+                    <option value="CONSIGNADO_CLT">Consignado CLT (Crédito do Trabalhador)</option>
+                    <option value="CONSIGNADO">Consignado INSS e servidor</option>
                     <option value="CARTAO_CONSIGNADO">Cartão consignado</option>
                     <option value="CREDITO_PESSOAL">Crédito pessoal</option>
                     <option value="VEICULO_REFINANCIAMENTO">Empréstimo com garantia de veículo</option>
@@ -688,10 +692,16 @@
             <a href="#simulacao" class="svc-cta product-cta" data-product="FGTS">Simular FGTS<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc svc-feature svc-tint">
+            <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg></div>
+            <h4>Consignado CLT</h4>
+            <p>O Crédito do Trabalhador, para quem tem carteira assinada, com as parcelas descontadas direto do salário.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="CONSIGNADO_CLT">Simular consignado CLT<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+          </article>
+          <article class="svc svc-feature svc-tint">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-user"/></svg></div>
-            <h4>Empréstimo consignado</h4>
-            <p>Para aposentados, pensionistas e servidores públicos.</p>
-            <a href="#simulacao" class="svc-cta product-cta" data-product="CONSIGNADO">Simular consignado<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
+            <h4>Consignado INSS e&nbsp;servidor</h4>
+            <p>Para aposentados e pensionistas do INSS e servidores públicos.</p>
+            <a href="#simulacao" class="svc-cta product-cta" data-product="CONSIGNADO" aria-label="Simular consignado INSS e servidor">Simular consignado<svg class="i" aria-hidden="true" focusable="false"><use href="#i-arrow-right"/></svg></a>
           </article>
           <article class="svc">
             <div class="svc-icon"><svg class="i" aria-hidden="true" focusable="false"><use href="#i-file-text"/></svg></div>
@@ -816,6 +826,10 @@
             <p class="faq-a">No financiamento, o crédito serve para comprar um veículo ou um imóvel. No empréstimo com garantia, você usa um veículo ou imóvel que já está no seu nome como garantia e recebe o dinheiro para usar como quiser, sem deixar de usar o bem.</p>
           </details>
           <details class="faq-item">
+            <summary>Quem pode fazer o consignado CLT?<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></summary>
+            <p class="faq-a">Quem trabalha com carteira assinada. É o Crédito do Trabalhador: as parcelas são descontadas direto do salário e, se você quiser, parte do FGTS pode entrar como garantia. A aprovação e as condições dependem da análise de cada instituição.</p>
+          </details>
+          <details class="faq-item">
             <summary>Quem aprova o crédito?<svg class="i" aria-hidden="true" focusable="false"><use href="#i-chevron-down"/></svg></summary>
             <p class="faq-a">A aprovação, as taxas e as condições dependem da análise e da política de crédito de cada instituição parceira. Nós buscamos as opções e orientamos você em todo o processo.</p>
           </details>
@@ -879,7 +893,8 @@
         <h2>Serviços</h2>
         <ul>
           <li><a href="#simulacao" class="product-cta" data-product="FGTS">Antecipação do FGTS</a></li>
-          <li><a href="#simulacao" class="product-cta" data-product="CONSIGNADO">Empréstimo consignado</a></li>
+          <li><a href="#simulacao" class="product-cta" data-product="CONSIGNADO_CLT">Consignado CLT</a></li>
+          <li><a href="#simulacao" class="product-cta" data-product="CONSIGNADO">Consignado INSS e servidor</a></li>
           <li><a href="#simulacao" class="product-cta" data-product="CREDITO_PESSOAL">Crédito pessoal</a></li>
           <li><a href="#servicos">Empréstimo com garantia</a></li>
           <li><a href="#servicos">Financiamento de veículo e imóvel</a></li>
